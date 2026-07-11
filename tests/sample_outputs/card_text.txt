@@ -1,0 +1,13 @@
+Token ID: 101
+Name: Aether Dragon
+Current Price: 50.25 ETH
+Last Sale Price: 42.50 ETH
+Owner: 0xabc
+Pack Slug: genesis
+Rarity: Legendary
+Listed: yes
+
+Timestamp | Type | Price | From | To
+----------|------|-------|------|---
+2026-07-10 02:00:00 | sale | 40.00 | 0x1 | 0x2
+2026-07-11 02:00:00 | sale | 42.50 | 0x2 | 0x3

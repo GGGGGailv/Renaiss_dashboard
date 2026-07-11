@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00c2a8"/><stop offset="1" stop-color="#102f36"/></linearGradient></defs>
+<rect width="720" height="960" rx="46" fill="url(#g)"/><rect x="34" y="34" width="652" height="892" rx="34" fill="none" stroke="white" stroke-opacity=".5" stroke-width="4"/>
+<circle cx="360" cy="390" r="180" fill="none" stroke="white" stroke-opacity=".75" stroke-width="14"/><path d="M210 480 L360 190 L510 480 L360 650 Z" fill="white" fill-opacity=".18" stroke="white" stroke-width="8"/>
+<text x="360" y="760" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="52" font-weight="700">RENAISS</text>
+<text x="360" y="820" text-anchor="middle" fill="white" fill-opacity=".75" font-family="Arial,sans-serif" font-size="26">DEMO CARD 02</text></svg>

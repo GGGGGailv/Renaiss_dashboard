@@ -1,0 +1,9 @@
+Total Cards: 2
+Listed Cards: 1
+24h Sales: 1
+24h Volume: 42.5
+
+Token ID | Name | Price | Pack | Rarity | Listed
+---------|------|-------|------|--------|-------
+101 | Aether Dragon | 50.25 | genesis | Legendary | yes
+102 | Neon Ronin | - | cyber-myth | Epic | no

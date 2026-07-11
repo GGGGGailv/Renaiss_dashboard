@@ -1,0 +1,6 @@
+{
+  "packs": [
+    {"slug": "genesis", "name": "Genesis Legends", "cardCount": 10, "floorPrice": 12.5, "averagePrice": 32.2, "marketCap": 322.0},
+    {"slug": "cyber-myth", "name": "Cyber Myth", "cardCount": 8, "floorPrice": 8.0, "averagePrice": 22.0, "marketCap": 176.0}
+  ]
+}

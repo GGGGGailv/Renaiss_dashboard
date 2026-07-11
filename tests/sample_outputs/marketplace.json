@@ -1,0 +1,28 @@
+{
+  "total": 2,
+  "listed_count": 1,
+  "sales_24h": 1,
+  "volume_24h": 42.5,
+  "cards": [
+    {
+      "tokenId": "101",
+      "name": "Aether Dragon",
+      "price": "50.25",
+      "owner": "0xabc",
+      "pack": "genesis",
+      "rarity": "Legendary",
+      "listed": true
+    },
+    {
+      "tokenId": "102",
+      "name": "Neon Ronin",
+      "lastSalePrice": 34.2,
+      "pack": "cyber-myth",
+      "rarity": "Epic",
+      "listed": false
+    }
+  ],
+  "recent_sales": [
+    {"id": "sale-1", "tokenId": "101", "price": 42.5, "timestamp": "2026-07-11T02:00:00Z"}
+  ]
+}
